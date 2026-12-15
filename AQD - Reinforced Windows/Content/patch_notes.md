@@ -1,4 +1,4 @@
-[h1]Patch 1.2[/h1]
+[h1]Patch 1.2a[/h1]
 [list]
-[*]Colorful icons.
+[*]Fix for incorrect reference.
 [/list]
