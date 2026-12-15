@@ -1,0 +1,18 @@
+<Solution>
+  <Folder Name="/AQD - Custom Advertisements/" />
+  <Folder Name="/AQD - Custom Advertisements/Content/" />
+  <Folder Name="/AQD - Custom Advertisements/Content/Data/" />
+  <Folder Name="/AQD - Custom Advertisements/Content/Data/Scripts/" />
+  <Folder Name="/AQD - Custom Advertisements/Content/Data/Scripts/enenra.AQD/">
+    <Project Path="AQD - Custom Advertisements/Content/Data/Scripts/enenra.AQD/aqd_billboards.csproj" />
+  </Folder>
+  <Folder Name="/AQD - LCD Color Profiles/" />
+  <Folder Name="/AQD - LCD Color Profiles/Content/" />
+  <Folder Name="/AQD - LCD Color Profiles/Content/Data/" />
+  <Folder Name="/AQD - LCD Color Profiles/Content/Data/Scripts/" />
+  <Folder Name="/AQD - LCD Color Profiles/Content/Data/Scripts/enenra.AQD/">
+    <Project Path="AQD - LCD Color Profiles/Content/Data/Scripts/enenra.AQD/aqd_lcdcolorprofiles.csproj">
+      <Platform Project="x64" />
+    </Project>
+  </Folder>
+</Solution>
